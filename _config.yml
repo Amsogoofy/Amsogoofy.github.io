@@ -1,3 +1,23 @@
-theme: jekyll-theme-minimal
-title: Octocat's homepage
-description: Bookmark this to keep an eye on my project updates!
+# Site settings
+title: JingleFM Incident Reporter
+description: Internal incident reporting tool for JingleFM services and Discord bot.
+lang: en
+
+# URL settings (update these to match your GitHub username and repo name)
+url: "https://Amsogoofy.github.io"
+baseurl: "/Amsogoofy.github.io"
+
+# Build settings (serve plain HTML/CSS/JS directly without theme overrides)
+theme: null
+markdown: kramdown
+permalink: pretty
+
+# Keep search engines from indexing your internal incident form
+plugins: []
+
+# Exclude non-site files from the published build
+exclude:
+  - README.md
+  - LICENSE
+  - .gitignore
+  - node_modules/
